@@ -1,0 +1,6 @@
+{
+  "name": "Lanka A/L Vault",
+  "description": "High-security Progressive Web App for Sri Lankan G.C.E. Advanced Level students with stream-locked past papers, interactive unit-wise Q&A, and an AI Visual Tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
